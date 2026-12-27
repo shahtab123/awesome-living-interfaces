@@ -93,6 +93,16 @@ A curated collection of **game-inspired software, living interfaces, world UIs, 
 | **Extalia Virtual Agent** | 3D office for Codex, Claude Code, Gemini, Antigravity, Hermes | [Extalia-VO/extalia-virtual-agent](https://github.com/Extalia-VO/extalia-virtual-agent) | Open source |
 | **AI Agent Company** | Steer Claude/Codex/Antigravity across machines in 3D | [buidangminh23/ai-agent-company](https://github.com/buidangminh23/ai-agent-company) | Open source |
 | **ineedhood-tech** | 3D office showing live AI agent activity | [salsabila2507/ineedhood-tech](https://github.com/salsabila2507/ineedhood-tech) | Open source |
+| **3D Office for AI Agents** | Claude Code sessions and subagents; answer questions and approve permissions | [victorciurlini/3d-office-for-ai-agents](https://github.com/victorciurlini/3d-office-for-ai-agents) | Open source |
+| **Orchestrator** | Walkable 3D office with real Claude Code employees | [brstic/orchestrator](https://github.com/brstic/orchestrator) | Open source |
+| **Agent Office (EmmaZhao422)** | Cartoon 3D office for shift-based agents, driven by activity logs | [EmmaZhao422/agent-office](https://github.com/EmmaZhao422/agent-office) | Open source |
+| **EverLoop** | Tycoon-style AI orchestration in a tiny 3D building | [juansebsol/ever-loop](https://github.com/juansebsol/ever-loop) | Open source |
+| **Claude Code Game Studio Office** | 21-agent game studio with 3D office and embedded terminals | [Arheky/claude-code-game-studio-office](https://github.com/Arheky/claude-code-game-studio-office) | Open source |
+| **Shin Azabu** | Miniature 3D office for herdr-core; paper sticker agents | [SloeGin/ShinAzabu](https://github.com/SloeGin/ShinAzabu) | Open source |
+| **Agent Office (yc2049)** | Claude Code and Codex robots; foam hammer and firing | [yc2049/agent-office](https://github.com/yc2049/agent-office) | Open source |
+| **Clawfice** | Local 3D office for Claude Code, Hermes, Codex, and OpenClaw | [HunterP1729/clawfice](https://github.com/HunterP1729/clawfice) | Open source |
+| **Garden Office** | Coastal 3D office for Claude Code, Codex, and Copilot | [jbarnell1/garden-office](https://github.com/jbarnell1/garden-office) | Open source |
+| **Agent Diorama** | Customizable 3D building for OpenBot agents | [l3eyourDev/agent-diorama](https://github.com/l3eyourDev/agent-diorama) | Open source |
 
 See [README.md](./README.md) for the full list across:
 

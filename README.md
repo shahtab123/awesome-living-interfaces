@@ -155,6 +155,16 @@ A widely shared critique, *"This Viral AI Tool Does Nothing, But Developers Can'
 - [Extalia Virtual Agent](https://github.com/Extalia-VO/extalia-virtual-agent) · 3D office + desktop/web workspace for Codex, Claude Code, Gemini CLI, Antigravity, and Hermes with reviewed hooks and Obsidian knowledge. `Open Source`
 - [AI Agent Company](https://github.com/buidangminh23/ai-agent-company) · 3D office to monitor and steer Claude, Codex, and Antigravity across machines with web approvals and agent-to-agent dispatch. `Open Source`
 - [ineedhood-tech](https://github.com/salsabila2507/ineedhood-tech) · 3D office that shows what your AI agents are doing in real time. `Open Source`
+- [3D Office for AI Agents](https://github.com/victorciurlini/3d-office-for-ai-agents) · 3D workspace for Claude Code sessions and subagents; answer questions and approve permissions. [Demo](https://victorciurlini.github.io/3d-office-for-ai-agents/). `Open Source`
+- [Orchestrator](https://github.com/brstic/orchestrator) · Walkable 3D office where real Claude Code sessions work as employees. [Demo](https://office-demo.sparkcan.com). `Open Source`
+- [Agent Office (EmmaZhao422)](https://github.com/EmmaZhao422/agent-office) · Cartoon 3D office where seven shift-based agents work, rest, and meet, driven by their activity logs. [Site](https://emmazhao422.github.io/agent-office/). `Open Source`
+- [EverLoop](https://github.com/juansebsol/ever-loop) · Tycoon-style AI orchestration in a tiny 3D building: hire agents, give each team a floor, and inspect finished projects. `Open Source`
+- [Claude Code Game Studio Office](https://github.com/Arheky/claude-code-game-studio-office) · 21-agent Claude Code game studio with a 3D studio office and embedded terminals. Turkish and English. `Open Source`
+- [Shin Azabu](https://github.com/SloeGin/ShinAzabu) · Miniature 3D office client for herdr-core: machines are floors, spaces are desk pods, and agents are paper sticker people. [Tour](https://sloegin.github.io/ShinAzabu/). `Open Source`
+- [Agent Office (yc2049)](https://github.com/yc2049/agent-office) · Small 3D office for Claude Code and Codex robots; finished agents sit on the couch, failed tests bring rain, and you can hit them with a foam hammer or fire them. `Open Source`
+- [Clawfice](https://github.com/HunterP1729/clawfice) · Local 3D office for Claude Code, Hermes, Codex, and OpenClaw agents. [Site](https://hunterp1729.github.io/clawfice/). `Open Source`
+- [Garden Office](https://github.com/jbarnell1/garden-office) · Local coastal 3D office for Claude Code, Codex, and GitHub Copilot with handoffs and attention cues. [Demo](https://jbarnell1.github.io/garden-office/). `Open Source`
+- [Agent Diorama](https://github.com/l3eyourDev/agent-diorama) · Unofficial Tauri and three.js companion that shows OpenBot agents in a customizable 3D building. `Open Source`
 
 <br>
 
