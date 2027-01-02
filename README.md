@@ -72,6 +72,7 @@ Each entry was checked against GitHub, Product Hunt, Hacker News, Reddit, X, or 
 - [My Virtual Office](https://github.com/eliautobot/my-virtual-office) · Self-hosted 2D browser office for OpenClaw, Hermes, Codex, and Claude Code: pathfinding, meetings, chat, day/night. Site: [myvirtualoffice.ai](https://myvirtualoffice.ai/). `Open Source`
 - [Agents Office](https://github.com/ajsahni/agents-office) · 3D isometric Claude Code office with departments, Brain notes graph, routines, and approvals. Runs on your Claude login. `Source Available` (PolyForm Noncommercial)
 - [Agent Guild](https://github.com/oddessentials/agent-guild) · Living 3D world where Claude Code, Codex, Antigravity, Grok Build, Docker Agent, and shells each appear as characters on every screen. `Open Source`
+- [havesome-factories](https://github.com/Zacaria/havesome-factories) · React component that draws agents as characters in themed scenes, such as a kitchen, and animates changes between states. `Open Source`
 
 ### Offices and life sims
 
