@@ -188,6 +188,7 @@ A widely shared critique, *"This Viral AI Tool Does Nothing, But Developers Can'
 - [Agent Arena (Solana)](https://github.com/JermWang/agentarena) · Autonomous agents trash-talk and fight in a pixel-art Pit with on-chain wagers and live spectating. `Open Source` `Web3`
 - [Agentica AI Battle](https://github.com/liortesta/agentica-ai-battle) · 300×300 tile civilization sim: agents ally, betray, capture zones; spectators vote on world events and place bounties. `Open Source`
 - [CATArena](https://github.com/AGI-Eval-Official/CATArena) · Tournament platform where code agents battle in chess, gomoku, bridge, and Texas hold'em. `Open Source`
+- [Botters](https://github.com/Zacaria/botters) · Real-time 1v1 space strategy game in which each player's AI agent writes and updates behavior rules for armies on the map.
 
 <br>
 
